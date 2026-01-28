@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bass guitar</title>
+    <link rel="stylesheet" href="./Libary/animate.min.css">
+    <link rel="icon" type="image/x-icon" href="./icon/photo_2025-11-20_14-23-33.jpg">
+    <style>
+        .aa{
+            display: flex;
+            justify-content: space-around;
+        }
+
+        p{
+            font-size: 40px;
+            padding-left: 10px;
+            padding-top: 30px;
+        }
+
+        .agl{
+            text-align: center;
+        }
+
+        .top{
+            display: flex;
+            /* transition: 0.3s all ease-in; */
+        }
+        /* .top:hover{
+            transform: scale(1.1);
+        } */
+        .bottom{
+            display: flex;
+             transition: 0.3s all ease-in;
+        }
+
+        .bottom:hover{
+            transition: scale(1.1);
+        }
+
+        .bot{
+            margin-top: 100px;
+        }
+
+        .mb{
+            display: flex;
+             transition: 0.3s all ease-in;
+        }
+
+        .mb:hover{
+            transition: scale(1.1);
+        }
+
+        .ee{
+            display: flex;
+             transition: 0.3s all ease-in;
+        }
+
+        .ee:hover{
+            transition: scale(1.1);
+        }
+
+        .learnmore{
+             width: 100px;
+            height: 50px;
+            margin-top: 20px;
+            margin-left: 20px;
+            background-color: rgb(251, 229, 103);
+            border: 2px solid white;
+             border-radius: 20px;
+             box-shadow: 5px 10px 15px black;
+             transition: 0.3s all ease-in;
+        }
+
+        .learnmore:hover{
+            background-color: rgb(251, 234, 135);
+            transform: scale(1.1);
+        }
+
+
+        .bd{
+            border-radius: 10px;
+            box-shadow: 10px 20px 20px black;
+        }
+
+        .bdr{
+            border-radius: 10px;
+            box-shadow: 10px 20px 20px black;
+        }
+
+        .fg{
+            border-radius: 10px;
+            box-shadow: 10px 20px 20px black;
+        }
+
+        .fgb{
+            border-radius: 10px;
+            box-shadow: 10px 20px 20px black;
+        }
+
+         *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        .container{
+            background-color: #382020;
+            height: 80px;
+            width: 1000px;
+            margin: 0 auto;
+            /* border: 1px solid red; */
+            position: sticky;
+            top: 0;
+            z-index: 2000;
+        }
+        
+        .header{
+            width: 100%;
+            height: 80px;
+            display: flex;
+            align-items: center;
+
+        } 
+
+        .header_img{
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            /* border: 1px solid skyblue; */
+           
+        }
+
+        .header h1{
+            font-size: 50px;            
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            color: white;
+            text-decoration: none;
+        }
+
+        .nav-item{
+    list-style: none;
+    padding: 10px;
+    /* padding-left: 60px; */
+    width: 165px;
+    text-align: center;
+}
+
+.nav-item:nth-child(odd){
+    background-color: #fff;
+}
+.nav-link{
+    text-decoration: none;
+    color: #fff;
+    
+   
+}
+
+.navbar{
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+     box-sizing: 10px 20px black;
+}
+
+.nav-bar{
+    /* border: 2px solid red; */
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0px 7px 10px 0px #000000;
+    width: 1000px;
+    
+    
+}
+
+nav{
+   
+    /* border: 1px solid red; */
+    background-color:black;
+    /* position: sticky; */
+    /* top: 0px; */
+    height: 40px;
+    width: 1000px;
+    margin: 0 auto;
+    /* z-index: 1000; */
+    display:flex;
+    align-items: center;
+    
+   
+   
+}
+
+*{
+    scroll-behavior: smooth;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.logo{
+    margin-left: 20px;
+    color: #fff;
+
+}
+
+section{
+    min-height: 100vh;
+    width: 100%;
+    padding-top: 50px;
+    
+}
+
+.tt{
+    background-color: #fff;
+    height: 40px;
+    color: black;
+    padding: 10px 50px;
+}
+
+.mm{
+     background-color: #fff;
+    height: 10px;
+    color: black;
+    padding: -1px 55px;
+}
+.bb{
+    padding: -3px 100px;
+}
+.cc{
+    padding: -1px 71px;
+}
+
+.dd{
+     background-color: #fff;
+    height: 10px;
+    color: black;
+    padding: -1px 55px;
+}
+
+.ff{
+    text-align: center;
+}
+
+.fe{
+    width: 200px;
+    height: 200px;
+    margin-top: -55px;
+    margin-left: 330px;
+
+}
+
+.lo{
+    display: flex;
+    justify-content: space-around;
+}
+
+.fo{
+    margin: 30px 0;
+
+}
+.fo ul{
+    display: flex;
+    justify-content: center;
+}
+
+.fo ul li a{
+    color: #fff;
+    margin: 20px;
+    text-decoration: none;
+    font-size: 1.3em;
+    opacity: 0.7;
+    transition: 0.5s;
+}
+
+.fo ul li a:hover{
+    opacity: 1;
+}
+
+footer{
+    width: 1000px;
+    height: auto;
+    margin: 0 auto;
+    background: black;
+    color: #fff;
+    margin-top: 155px;
+}
+
+.footer-bottom{
+    text-align: center;
+}
+
+.cen{
+    text-align: center;
+}
+
+.box{
+    width: 1000px;
+    height: 1000px;
+    background-color: #382020;
+    margin: 0 auto;
+}
+
+.my{
+    color: #fff;
+}
+    </style>
+</head>
+<body>
+
+     <script src="./Libary/wow.min.js"></script>
+    <script>
+    wow = new WOW(
+                      {
+                      boxClass:     'wow',      // default
+                      animateClass: 'animate__animated', // default
+                      offset:       0,          // default
+                      mobile:       true,       // default
+                   live:         true        // default
+                       }
+                    )
+                    wow.init();
+    </script>
+    <div class="container">
+            <div class="header">
+                <img src="./photo/logo.jpg" alt="" class="header_img">
+                <h1>Music Course</h1>
+            </div> 
+            <nav>  
+        <div class="navbar">
+            <ul class="nav-bar">
+            <li class="nav-item">
+                <a href="#home" class="nav-link tt ">Home</a>
+            </li>
+
+             <li class="nav-item">
+                <a href="#Musical-Instruments" class="nav-link bb">Musical Instruments</a>
+            </li>
+
+             <li class="nav-item">
+                <a href="#Learn-with-videos" class="nav-link mm">Learn with videos</a>
+            </li> 
+
+             <li class="nav-item">
+                <a href="#Service" class="nav-link cc">Service</a>
+            </li> 
+
+            <li class="nav-item">
+                <a href="#Purpose" class=" nav-link dd">Purpose</a>
+            </li>
+
+            <li class="nav-item">
+                <a href="#Members" class=" nav-link ff">Members</a>
+            </li>
+
+            </ul>
+            </div>
+        </nav> 
+     </div>
+     <div class="box">
+         <h1 class=" agl wow animate__bounceInDown">Acoustic guitar lesson videos</h1>
+         <a href="./MBand.html#Learn-with-videos">
+        <button class="learnmore wow animate__rubberBand">Back</button>
+     </a>
+    <div>
+        <div class="aa">
+            <div class="top wow animate__fadeInDown ">
+            <video src="./bass guitar/video_2025-11-20_12-38-20.mp4" controls width="300px " height="200px" class="bd"></video>
+            <p class="my">Video 1</p>
+            </div>
+            <div class="bottom wow animate__fadeInDown animate__delay-1s">
+            <video src="./bass guitar/video_2025-11-22_08-28-44.mp4" controls width="300px " height="200px" class="bdr"></video>
+            <p class="my">video 2</p>
+            </div>
+        </div> 
+        <div class="aa bot">
+            <div class="mb wow animate__fadeInDown animate__delay-2s">
+            <video src="./bass guitar/video_2025-11-22_08-28-57.mp4" controls width="300px " height="200px" class="fg"></video>
+            <p class="my">Video 3</p>
+            </div>
+            <div class="ee wow animate__fadeInDown animate__delay-3s">
+            <video src="./bass guitar/video_2025-11-22_08-29-10.mp4" controls width="300px " height="200px" class="fgb"></video>
+            <p class="my">Video 4</p>
+            </div>
+        </div>
+    </div>
+        <footer>
+            <p class="cen">Music Course</p>
+            <div class="fo"> 
+                <ul>          
+                <li><a href="#home">Home</a></li>
+                <li><a href="#Musical-Instruments">Musicalinstrument</a></li>
+                <li><a href="#Learn-with-videos">Learn with video</a></li>
+                <li><a href="#Service">Service</a></li> 
+                <li><a href="#Purpose">Purpose</a></li> 
+                 <li><a href="#Members">Members</a></li>
+                 <li><a href="./Sketch.html">Sketch</a></li>
+                 <li><a href="./Invocation.html">Invocation</a></li>
+                </ul>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright &copy; 2025; Designed by <span class="designed">Kan Zun Ahin Group</span></p>
+            </div>
+
+        </footer>
+        
+    </div>
+</body>
+</html>
